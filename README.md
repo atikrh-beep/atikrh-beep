@@ -43,33 +43,6 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/atikrh-beep/atikrh-beep/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<p align="center">
-  <sub>One contribution at a time. One step closer to mastery.</sub>
-</p>
-
-<p align="center"><b>PROJECT CONTROL CENTER</b></p>
-
-<p align="center"><b>◈ Personal Portfolio</b></p>
-
-<p align="center">
-  <a href="https://github.com/atikrh-beep/atikurrahman.site">
-    <img width="49%"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=atikrh-beep&repo=atikurrahman.site&theme=tokyonight&hide_border=true"
-    alt="Personal portfolio repository card" />
-  </a>
-  <a href="https://atikurrahmansite.vercel.app/">
-    <img src="https://img.shields.io/badge/OPEN-LIVE%20PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"
-    alt="Open live portfolio" />
-  </a>
-</p>
-
-<p align="center">Personal developer website and portfolio entry point.</p>
-
-<p align="center">
-  <a href="https://github.com/atikrh-beep?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-818CF8?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
-  </a>
-</p>
 
 <p align="center"><b>ACHIEVEMENT MONITOR</b></p>
 
@@ -91,35 +64,7 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
   <sub>These technologies represent my learning and development interests, not a claim of equal proficiency in every tool.</sub>
 </p>
 
-<p align="center"><b>ACTIVE LEARNING PIPELINE</b></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/COMPUTER%20SCIENCE%20FUNDAMENTALS-38BDF8?style=for-the-badge" alt="Learning stage" /><br />
-  <b>↓</b><br />
-  <img src="https://img.shields.io/badge/ALGORITHMS%20%26%20DSA-818CF8?style=for-the-badge" alt="Learning stage" /><br />
-  <b>↓</b><br />
-  <img src="https://img.shields.io/badge/FRONTEND%20ENGINEERING-6D28D9?style=for-the-badge" alt="Learning stage" /><br />
-  <b>↓</b><br />
-  <img src="https://img.shields.io/badge/BACKEND%20DEVELOPMENT-172554?style=for-the-badge" alt="Learning stage" /><br />
-  <b>↓</b><br />
-  <img src="https://img.shields.io/badge/BUILD%20%E2%80%A2%20TEST%20%E2%80%A2%20SHIP-0EA5E9?style=for-the-badge" alt="Learning stage" />
-</p>
-
-<p align="center">
-  My current priorities are to strengthen programming fundamentals, improve frontend engineering, learn backend development, and build practical projects with thoughtful user experiences.
-</p>
-
-<p align="center"><b>CONNECT WITH ME</b></p>
-
-<p align="center">
-  <a href="https://atikurrahmansite.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/atikrh-beep"><img src="https://img.shields.io/badge/GITHUB-PROFILE-818CF8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://bd.linkedin.com/in/md-atikur-rahman-4874aa299"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
-<p align="center">
-  <code>COMPUTER SCIENCE</code> &nbsp; <code>SOFTWARE DEVELOPMENT</code> &nbsp; <code>PROBLEM SOLVING</code>
-</p>
 
 <p align="center">
   <sub>Designed with curiosity and a passion for technology.<br />Dashboard widgets rely on external services. If a card stops loading, check the provider or consider self-hosting it.</sub>
@@ -127,16 +72,6 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
 
 <p align="center">
   <b>BUILD WITH PURPOSE. LEARN WITH CURIOSITY. IMPROVE EVERY DAY.</b>
-</p>
-
-<p align="center"><b>CONTRIBUTION GRAPH</b></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atikrh-beep/atikrh-beep/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/atikrh-beep/atikrh-beep/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/atikrh-beep/atikrh-beep/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-  </picture>
 </p>
 
 <!--
