@@ -47,15 +47,6 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
 </picture>
 
 
-<p align="center"><b>TECHNOLOGY MATRIX</b></p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,git,github,vscode,arduino&theme=dark&perline=5" alt="Programming languages and development tools" />
-</p>
-
-<p align="center">
-  <sub>These technologies represent my learning and development interests, not a claim of equal proficiency in every tool.</sub>
-</p>
 <p align="center">
   <b>BUILD WITH PURPOSE. LEARN WITH CURIOSITY. IMPROVE EVERY DAY.</b>
 </p>
