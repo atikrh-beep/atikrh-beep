@@ -2,15 +2,25 @@
   <img width="100%" src="https://raw.githubusercontent.com/atikrh-beep/atikrh-beep/main/assets/header.svg?v=2" alt="Atikur Rahman - Full-Stack Web Developer" />
 </p>
 
-<p align="center">
-  <i>Exploring Computer Science, Problem Solving, AI & Innovative Technology.</i>
-</p>
+<h1 align="center">CS & AI Student & Aspiring Full-Stack Developer from Bangladesh 🇧🇩</h1>
 
-<p align="center"><b>Aspiring Full-Stack Web Developer from Bangladesh</b></p>
+I'm a Computer Science student focused on AI and full-stack web development. I enjoy building clean, useful applications and understanding how great software is made, from intuitive frontends to the backend systems behind them.
 
-<p align="center">
-  I'm a passionate developer focused on building clean, useful web applications and learning how great software is made. I enjoy working across the stack, from crafting intuitive frontends to understanding the backend systems behind them, using technology to solve real-world problems.
-  As a continuous learner, I thrive on exploring new tools, strengthening my problem-solving through algorithms, and taking on challenging projects. My goal is always to create impactful, well-designed solutions while growing alongside the tech community.
+I'm a continuous learner who thrives on problem solving, algorithms, and challenging projects. My goal is to create impactful, well-designed solutions while growing alongside the tech community.
+
+![Location](https://img.shields.io/badge/Location-Bangladesh-0077B6?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Full%20Stack-2ECC9A?style=flat-square)
+
+- 🌍 Based in Bangladesh
+- 🌱 Currently learning **Java OOP**, **exception handling** and **full-stack web development**
+- 🧠 Exploring **AI** and **problem solving**
+- 🛠️ Building mini projects to practice what I learn
+- 🤝 Open to collaborating on student and open-source projects
+
+## 👨‍💻 Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,git,github,vscode,arduino&perline=5" alt="Languages and tools" />
 </p>
 
 <p align="center"><b>GITHUB ANALYTICS</b></p>
