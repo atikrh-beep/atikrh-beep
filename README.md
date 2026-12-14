@@ -17,12 +17,15 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
 - 🛠️ Building mini projects to practice what I learn
 - 🤝 Open to collaborating on student and open-source projects
 
-## 👨‍💻 Languages and Tools
+<p align="center"><b>TECHNOLOGY MATRIX</b></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,git,github,vscode,arduino&perline=5" alt="Languages and tools" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,git,github,vscode,arduino&theme=dark&perline=5" alt="Programming languages and development tools" />
 </p>
 
+<p align="center">
+  <sub>These technologies represent my learning and development interests, not a claim of equal proficiency in every tool.</sub>
+</p>
 <p>
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=atikrh-beep&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
   <img height="160" src="https://streak-stats.demolab.com?user=atikrh-beep&theme=tokyonight&hide_border=true" alt="GitHub streak" />
@@ -54,15 +57,6 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
   <sub>Trophies are generated from GitHub activity and provider-defined criteria. They are not professional certifications.</sub>
 </p>
 
-<p align="center"><b>TECHNOLOGY MATRIX</b></p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,git,github,vscode,arduino&theme=dark&perline=5" alt="Programming languages and development tools" />
-</p>
-
-<p align="center">
-  <sub>These technologies represent my learning and development interests, not a claim of equal proficiency in every tool.</sub>
-</p>
 
 
 
