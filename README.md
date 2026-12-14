@@ -2,7 +2,7 @@
   <img width="100%" src="https://raw.githubusercontent.com/atikrh-beep/atikrh-beep/main/assets/header.svg?v=2" alt="Atikur Rahman - Full-Stack Web Developer" />
 </p>
 
-<h1 align="center">CS & AI Student & Aspiring Full-Stack Developer from Bangladesh 🇧🇩</h1>
+<h2 align="center">CS & AI Student & Aspiring Full-Stack Developer from Bangladesh 🇧🇩</h2>
 
 I'm a Computer Science student focused on AI and full-stack web development. I enjoy building clean, useful applications and understanding how great software is made, from intuitive frontends to the backend systems behind them.
 
