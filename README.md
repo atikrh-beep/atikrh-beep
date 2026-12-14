@@ -47,23 +47,15 @@ I'm a continuous learner who thrives on problem solving, algorithms, and challen
 </picture>
 
 
-<p align="center"><b>ACHIEVEMENT MONITOR</b></p>
+<p align="center"><b>TECHNOLOGY MATRIX</b></p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=atikrh-beep&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" alt="GitHub profile trophies" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,git,github,vscode,arduino&theme=dark&perline=5" alt="Programming languages and development tools" />
 </p>
 
 <p align="center">
-  <sub>Trophies are generated from GitHub activity and provider-defined criteria. They are not professional certifications.</sub>
+  <sub>These technologies represent my learning and development interests, not a claim of equal proficiency in every tool.</sub>
 </p>
-
-
-
-
-<p align="center">
-  <sub>Designed with curiosity and a passion for technology.<br />Dashboard widgets rely on external services. If a card stops loading, check the provider or consider self-hosting it.</sub>
-</p>
-
 <p align="center">
   <b>BUILD WITH PURPOSE. LEARN WITH CURIOSITY. IMPROVE EVERY DAY.</b>
 </p>
